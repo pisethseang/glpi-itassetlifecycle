@@ -73,8 +73,7 @@ docker ps --format 'table {{.Names}}\t{{.Image}}\t{{.Status}}'
 **2. Extract ZIP in your Mac Terminal** (from the folder containing the downloaded ZIP):
 
 ```bash
-mkdir -p /tmp/ial-v031
-unzip -oq itassetlifecycle_GLPI12_v0.3.1_PisethSEANG_NoBanner_UAT.zip -d /tmp/ial-v031
+
 ```
 
 **3. Copy to the GLPI 12 container** (only if the plugin folder is not bind-mounted):
